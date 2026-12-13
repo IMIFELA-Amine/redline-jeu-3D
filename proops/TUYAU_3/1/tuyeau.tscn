@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bs7cjbqmgoy7b"]
+
+[ext_resource type="PackedScene" uid="uid://bqjgb7nq4jdlc" path="res://proops/TUYAU_3/1/tuyeau_3_1.gltf" id="1_m72gs"]
+[ext_resource type="Material" uid="uid://d33vxjahgg0fo" path="res://texture/orange.tres" id="2_tlkit"]
+
+[node name="Sketchfab_Scene" unique_id=1793340695 instance=ExtResource("1_m72gs")]
+
+[node name="defaultMaterial3" parent="Sketchfab_model/Collada visual scene group/straight_lo" parent_id_path=PackedInt32Array(928351924) index="0" unique_id=316541859]
+surface_material_override/0 = ExtResource("2_tlkit")

@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://cxs736gehv6fo"]
+
+[ext_resource type="PackedScene" uid="uid://dkjkurhliigng" path="res://proops/BUILDING/scene.gltf" id="1_sumsf"]
+[ext_resource type="Material" uid="uid://dbl63whjlojn1" path="res://texture/verre.tres" id="2_0v44y"]
+
+[node name="Sketchfab_Scene" unique_id=593385417 instance=ExtResource("1_sumsf")]
+
+[node name="Plane_0" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="0" unique_id=19231471]
+visible = false
+
+[node name="Plane_1" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="1" unique_id=1657321680]
+visible = false
+
+[node name="Plane_2" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="2" unique_id=56349861]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_22" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="3" unique_id=1470676090]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_23" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="4" unique_id=1848211103]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_24" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="5" unique_id=1392451035]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_25" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="6" unique_id=682367285]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_26" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="7" unique_id=1601019627]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_27" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="8" unique_id=809787210]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_28" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="9" unique_id=648156226]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_29" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="10" unique_id=1409402378]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_210" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="11" unique_id=951772686]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_211" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="12" unique_id=810630263]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_212" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="13" unique_id=1942843951]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_213" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="14" unique_id=730618894]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_214" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="15" unique_id=729677915]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_215" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="16" unique_id=1365883829]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_216" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="17" unique_id=871950346]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_217" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="18" unique_id=1842738429]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_220" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="21" unique_id=135214711]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_221" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="22" unique_id=189653737]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_222" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="23" unique_id=548896592]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_223" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="24" unique_id=1081073880]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_224" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="25" unique_id=1049922793]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_225" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="26" unique_id=909150368]
+surface_material_override/0 = ExtResource("2_0v44y")
+
+[node name="Plane_226" parent="Sketchfab_model/Root/Plane" parent_id_path=PackedInt32Array(578955144) index="27" unique_id=2115937217]
+surface_material_override/0 = ExtResource("2_0v44y")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bvalwd2y1luqd"]
+
+[ext_resource type="PackedScene" uid="uid://cdvt4d7t1n5lw" path="res://proops/TUYAU_3/2/tuyau_3.gltf" id="1_uww2c"]
+[ext_resource type="Material" uid="uid://d33vxjahgg0fo" path="res://texture/orange.tres" id="2_ke465"]
+
+[node name="Sketchfab_Scene" unique_id=438062721 instance=ExtResource("1_uww2c")]
+
+[node name="defaultMaterial" parent="Sketchfab_model/Collada visual scene group/pipe_lo" parent_id_path=PackedInt32Array(713421725) index="0" unique_id=718515199]
+surface_material_override/0 = ExtResource("2_ke465")

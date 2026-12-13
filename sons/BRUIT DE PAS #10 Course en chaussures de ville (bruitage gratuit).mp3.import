@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bh68kxmh2nki2"
+path="res://.godot/imported/BRUIT DE PAS #10 Course en chaussures de ville (bruitage gratuit).mp3-4175e426789b0806dcdcbc86babdde9d.mp3str"
+
+[deps]
+
+source_file="res://sons/BRUIT DE PAS #10 Course en chaussures de ville (bruitage gratuit).mp3"
+dest_files=["res://.godot/imported/BRUIT DE PAS #10 Course en chaussures de ville (bruitage gratuit).mp3-4175e426789b0806dcdcbc86babdde9d.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0.0
+beat_count=0
+bar_beats=4

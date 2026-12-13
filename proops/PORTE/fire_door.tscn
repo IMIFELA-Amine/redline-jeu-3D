@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://t4pjb5asshqt"]
+
+[ext_resource type="PackedScene" uid="uid://cratnij2efsq4" path="res://proops/PORTE/Fire Door.glb" id="1_8loru"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aff65"]
+albedo_color = Color(0.9490196, 0.6039216, 0.21960784, 1)
+
+[node name="Fire Door" unique_id=1860639673 instance=ExtResource("1_8loru")]
+
+[node name="fire_door" parent="." index="0" unique_id=358056673]
+surface_material_override/0 = SubResource("StandardMaterial3D_aff65")
