@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
 const  SPEED = 5.0
-const RUN = 2
+const RUN = 1.8
 const TURN_SPEED = 0.05
 const GRAVITY = 30
 const SLIDE = 1.0
@@ -9,6 +9,7 @@ const CLIMB = 6.0
 var run_time = 0.0
 var direction_2D : Vector2
 var direction_3D : Vector3
+var is_jump = false
 var is_slide = false
 var slide_time = 0.0
 var slide_direction = Vector3.ZERO
@@ -18,7 +19,8 @@ var can_wall_run = false
 var is_wall_run = false
 var boost_wall_run = Vector3.ZERO
 var is_climb = false
-
+var timer_fall = 0.0
+var target_camera_fall = -0.481
 
 @onready var timer = $Timer
 @onready var animation = $AnimationPlayer
@@ -27,6 +29,7 @@ var is_climb = false
 @onready var camera_slide = $Camera3D.position.y
 @onready var rayon_haut = $RayHaut
 @onready var rayon_bas = $RayBas
+@onready var son_pas = $AudioStreamPlayer
 
 func _physics_process(delta: float): 
 	direction_2D = Input.get_vector(
@@ -40,13 +43,18 @@ func _physics_process(delta: float):
 	else : run_time = 0.0
 	var speed = SPEED
 	var target_fov = 90.0
+	
 	if run_time > 1.5:
 		speed = SPEED * RUN
 		target_fov = 110.0
 		camera.fov = lerpf(camera.fov, target_fov, 5*delta)
+		if not son_pas.playing and is_on_floor() and not is_wall_run and not is_jump:
+			son_pas.play()
+		
 	else : 
 		target_fov = 90.0
 		camera.fov = lerpf(camera.fov, target_fov, 5*delta)
+		son_pas.stop()
 	
 	direction_3D = transform.basis * Vector3(direction_2D.x, 0, direction_2D.y)
 	direction_3D = direction_3D.normalized()
@@ -56,6 +64,15 @@ func _physics_process(delta: float):
 #		self.rotate_y(TURN_SPEED)
 #	if direction_2D.x > 0:
 #		self.rotate_y(-TURN_SPEED)
+		
+	if not is_on_floor():
+		timer_fall += delta
+		if timer_fall > 1 : 
+			camera.position.z = lerp(camera.position.z, target_camera_fall, 5*delta)
+	else:
+		timer_fall = 0.0
+		camera.position.z = lerp(camera.position.z, -0.357, 5*delta)
+		
 		
 	#GRAVITY
 	if not is_on_floor():
@@ -78,8 +95,11 @@ func _physics_process(delta: float):
 		
 	#JUMP
 	if Input.is_action_just_pressed("jump") and is_on_floor() and not is_climb :
+		is_jump = true
 		velocity.y = 10
 		can_wall_run = true
+	if Input.is_action_just_released("jump"):
+		is_jump = false
 	if not is_climb:
 		wall_run()
 	velocity.x += boost_wall_run.x
@@ -118,8 +138,10 @@ func _physics_process(delta: float):
 		animation.play("Climb/mixamo_com")
 	elif is_slide:
 		animation.play("Slide/mixamo_com")
+	elif not is_on_floor() and timer_fall > 1:
+		animation.play("Fall/mixamo_com", 0.2)
 	elif not is_on_floor():
-		animation.play("Jump/mixamo_com",0.2)
+		animation.play("Jump/mixamo_com", 0.2)
 	elif direction_2D == Vector2.ZERO:
 		animation.play("Idle/mixamo_com",0.2)
 	elif run_time > 1.5:

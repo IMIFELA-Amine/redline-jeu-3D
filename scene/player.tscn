@@ -5,10 +5,12 @@
 [ext_resource type="AnimationLibrary" uid="uid://byhkenfe5yh45" path="res://animation/CLIMB/Climb.res" id="3_2fvbb"]
 [ext_resource type="AnimationLibrary" uid="uid://cqb040n006uxv" path="res://animation/RUN/FastRun.fbx" id="3_oh5ij"]
 [ext_resource type="AnimationLibrary" uid="uid://dgo4e4doyj0hp" path="res://animation/IDLE/Idle.fbx" id="4_hp4bs"]
+[ext_resource type="AnimationLibrary" uid="uid://cgh25wwjnwc2j" path="res://animation/FALL/Falling.fbx" id="4_ml7e8"]
 [ext_resource type="AnimationLibrary" uid="uid://beoru1w4cwsme" path="res://animation/JUMP/Jump.fbx" id="5_g2vtq"]
 [ext_resource type="AnimationLibrary" uid="uid://cjbe8g0j4xk2o" path="res://animation/WALK/Walking.fbx" id="6_2fvbb"]
 [ext_resource type="AnimationLibrary" uid="uid://b2ag4cicsuo6q" path="res://animation/SLIDE/Slide.res" id="6_hp4bs"]
 [ext_resource type="AnimationLibrary" uid="uid://cegw4yn5p7hts" path="res://animation/WALL_RUN/WallRun.res" id="8_g2vtq"]
+[ext_resource type="AudioStream" uid="uid://bh68kxmh2nki2" path="res://sons/BRUIT DE PAS #10 Course en chaussures de ville (bruitage gratuit).mp3" id="11_ihjo1"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2fwfx"]
 
@@ -35,6 +37,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1110989227]
 root_node = NodePath("../Kachujin G Rosales")
 libraries/Climb = ExtResource("3_2fvbb")
+libraries/Fall = ExtResource("4_ml7e8")
 libraries/FastRun = ExtResource("3_oh5ij")
 libraries/Idle = ExtResource("4_hp4bs")
 libraries/Jump = ExtResource("5_g2vtq")
@@ -44,6 +47,7 @@ libraries/WallRun = ExtResource("8_g2vtq")
 autoplay = &"Idle/mixamo_com"
 
 [node name="Timer" type="Timer" parent="." unique_id=1149214163]
+wait_time = 1.5
 one_shot = true
 
 [node name="RayHaut" type="RayCast3D" parent="." unique_id=221215336]
@@ -53,5 +57,9 @@ target_position = Vector3(0, 0, -1)
 [node name="RayBas" type="RayCast3D" parent="." unique_id=1075809810]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9, 0)
 target_position = Vector3(0, 0, -1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=319810499]
+stream = ExtResource("11_ihjo1")
+volume_db = -50.0
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
