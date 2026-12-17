@@ -1,0 +1,318 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://b2ppfi5xg1c5b"
+path="res://.godot/imported/scene.gltf-5a0085a185fe52b86425695fb5795c76.scn"
+
+[deps]
+
+source_file="res://proops/GRUE/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-5a0085a185fe52b86425695fb5795c76.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_052/Cube_052_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_053/Cube_053_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_054/Cube_054_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_055/Cube_055_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_056/Cube_056_frame_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_057/Cube_057_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_058/Cube_058_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_059/Cube_059_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_060/Cube_060_CONCRETE_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_061/Cube_061_CONCRETE_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_062/Cube_062_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_063/Cube_063_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_064/Cube_064_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_065/Cube_065_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_066/Cube_066_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_067/Cube_067_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_068/Cube_068_BUCKET_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_069/Cube_069_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_070/Cube_070_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_071/Cube_071_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_072/Cube_072_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_072/Slice_005/Slice_005_GLASS_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_072/Slice_006/Slice_006_GLASS_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_072/Slice_007/Slice_007_GLASS_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_072/Slice_008/Slice_008_GLASS_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_072/Slice_009/Slice_009_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_073/Cube_073_CONCRETE_0": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_074/Cube_074_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_075/Cube_075_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_076/Cube_076_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_077/Cube_077_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_078/Cube_078_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_079/Cube_079_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_080/Cube_080_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_081/Cube_081_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_082/Cube_082_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_083/Cube_083_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_084/Cube_084_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_085/Cube_085_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_086/Cube_086_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_087/Cube_087_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_088/Cube_088_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_089/Cube_089_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_090/Cube_090_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_091/Cube_091_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_092/Cube_092_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_093/Cube_093_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_094/Cube_094_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_095/Cube_095_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_096/Cube_096_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_097/Cube_097_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_098/Cube_098_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_099/Cube_099_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_100/Cube_100_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_101/Cube_101_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_102/Cube_102_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cube_103/Cube_103_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_010/Cylinder_010_IRON_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_011/Cylinder_011_IRON_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_012/Cylinder_012_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_013/Cylinder_013_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_016/Cylinder_016_UV_0": {
+"generate/physics": true,
+"physics/shape_type": 3,
+"primitive/position": Vector3(-0.2, 0, 25),
+"primitive/size": Vector3(0.2, 2, 50)
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_017/Cylinder_017_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_018/Cylinder_018_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Cylinder_019/Cylinder_019_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_005_Curve_002/Plane_005_Curve_002_ROPE_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_005_Curve_003/Plane_005_Curve_003_ROPE_0": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_023/Plane_023_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_024/Plane_024_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_025/Plane_025_IRON_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_026/Plane_026_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_027/Plane_027_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_028/Plane_028_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_029/Plane_029_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_030/Plane_030_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_031/Plane_031_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_032/Plane_032_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_033/Plane_033_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_034/Plane_034_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_035/Plane_035_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_036/Plane_036_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_037/Plane_037_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_038/Plane_038_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_039/Plane_039_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_040/Plane_040_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_041/Plane_041_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_043/Plane_043_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_044/Plane_044_UV_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/Tower_crane_fbx/RootNode/Plane_045/Plane_045_UV_0": {
+"generate/physics": true
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

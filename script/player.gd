@@ -30,6 +30,7 @@ var target_camera_fall = -0.481
 @onready var rayon_haut = $RayHaut
 @onready var rayon_bas = $RayBas
 @onready var son_pas = $AudioStreamPlayer
+@onready var area_grue = $"../Proops/B1/GRUE/Sketchfab_Scene/Area3D"
 
 func _physics_process(delta: float): 
 	direction_2D = Input.get_vector(
@@ -86,6 +87,7 @@ func _physics_process(delta: float):
 	if Input.is_action_pressed("jump") and rayon_bas.is_colliding() and rayon_haut.is_colliding() == false:
 		is_climb = true
 		can_wall_run = false
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	if is_climb:
 		velocity = Vector3(0, CLIMB, 0)
 		if rayon_bas.is_colliding() == false:
@@ -154,6 +156,8 @@ func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	
 func _unhandled_input(event):
+	if is_climb:
+		return
 	if event is InputEventMouseMotion:
 		rotation_degrees.y -= event.relative.x * 0.5
 		$Camera3D.rotation_degrees.x -= event.relative.y * 0.2
@@ -163,7 +167,6 @@ func _unhandled_input(event):
 	if event.is_action_pressed("ui_cancel"):
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 		
-
 func wall_run():
 	var angle = 90 - rad_to_deg(direction_3D.angle_to(-get_wall_normal()))
 	
@@ -193,3 +196,8 @@ func _on_timer_timeout() -> void:
 	if is_wall_run:
 		is_wall_run = false
 		boost_wall_run = wall_normal * 8
+
+#GRUE
+func _on_area_3d_body_entered(body: Node3D) -> void:
+	if body == CharacterBody3D:
+		is_climb = true

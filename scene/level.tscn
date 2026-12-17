@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://bs7cjbqmgoy7b" path="res://proops/TUYAU_3/1/tuyeau.tscn" id="20_e371o"]
 [ext_resource type="PackedScene" uid="uid://c5lsgny7enit5" path="res://proops/ANTENNE_2/antenne_2.gltf" id="20_qucoa"]
 [ext_resource type="PackedScene" uid="uid://cjuhba6fceej7" path="res://proops/PANNEAU_PUB/panneau_pub.tscn" id="20_tb2sr"]
+[ext_resource type="PackedScene" uid="uid://b2ppfi5xg1c5b" path="res://proops/GRUE/scene.gltf" id="21_l54ph"]
 [ext_resource type="PackedScene" uid="uid://dmqhsm6u0s1t7" path="res://proops/VENTILATION/ventilation.gltf" id="21_qucoa"]
 [ext_resource type="PackedScene" uid="uid://b54dthus2vikm" path="res://proops/CAMERA/security_camera_01_1k.gltf" id="23_l54ph"]
 [ext_resource type="PackedScene" uid="uid://cwppaohled5aj" path="res://scene/death_zone.tscn" id="24_e371o"]
@@ -6479,6 +6480,9 @@ metadata/_xogot_modeler = {
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_aw33w"]
 data = PackedVector3Array(-750, -0.00049999997, -750, 750, 0.00049999997, -750, -750, 0.00049999997, -750, -750, -0.00049999997, -750, 750, -0.00049999997, -750, 750, 0.00049999997, -750, -750, -0.00049999997, 750, 750, 0.00049999997, 750, 750, -0.00049999997, 750, -750, -0.00049999997, 750, -750, 0.00049999997, 750, 750, 0.00049999997, 750, -750, -0.00049999997, -750, -750, 0.00049999997, 750, -750, -0.00049999997, 750, -750, -0.00049999997, -750, -750, 0.00049999997, -750, -750, 0.00049999997, 750, 750, -0.00049999997, -750, 750, 0.00049999997, 750, 750, 0.00049999997, -750, 750, -0.00049999997, -750, 750, -0.00049999997, 750, 750, 0.00049999997, 750, -750, -0.00049999997, -750, 750, -0.00049999997, 750, 750, -0.00049999997, -750, -750, -0.00049999997, -750, -750, -0.00049999997, 750, 750, -0.00049999997, 750, -750, 0.00049999997, -750, 750, 0.00049999997, 750, -750, 0.00049999997, 750, -750, 0.00049999997, -750, 750, 0.00049999997, -750, 750, 0.00049999997, 750)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_yvtnn"]
+size = Vector3(1.9249268, 41.01544, 1)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_2fwfx"]
 size = Vector3(1, 1, 1.2497559)
 
@@ -6494,7 +6498,7 @@ light_energy = 1.7
 shadow_enabled = true
 
 [node name="Player" parent="." unique_id=546314594 instance=ExtResource("1_s4405")]
-transform = Transform3D(0.9999973, 0, -0.0023742337, 0, 1, 0, 0.0023742337, 0, 0.9999973, 59.962486, 372.8929, 94.92558)
+transform = Transform3D(0.9999972, 0, -0.0023742334, 0, 1, 0, 0.0023742334, 0, 0.9999972, 59.962486, 372.8929, 94.92558)
 
 [node name="Map" type="Node3D" parent="." unique_id=1680620992]
 transform = Transform3D(0.99999994, 0, 0, 0, 0, -0.99999994, 0, 0.99999994, 0, 47.257, 373, 198.203)
@@ -6858,7 +6862,7 @@ metadata/_xogot_modeler_generated_collision = true
 shape = SubResource("ConcavePolygonShape3D_kfbl3")
 
 [node name="Building3" type="MeshInstance3D" parent="Map" unique_id=63887453]
-transform = Transform3D(1.0000001, 0, 0, 0, 0, 1.0000001, 0, -1.0000001, 0, -44.330154, 166.64252, 211.3722)
+transform = Transform3D(1.0000001, 0, 0, 0, 0, 1.0000001, 0, -1.0000001, 0, -44.330154, 134.83392, 153.39882)
 mesh = SubResource("ArrayMesh_ukt71")
 metadata/_xogot_modeler_collision = {
 "auto_resize": false,
@@ -7163,13 +7167,13 @@ transform = Transform3D(-0.9998684, 0, 0.016223824, 0, 1, 0, -0.016223824, 0, -0
 [node name="TUYEAU" type="Node3D" parent="Proops/B1" unique_id=1099680779]
 
 [node name="tuyau_gauche" parent="Proops/B1/TUYEAU" unique_id=438062721 instance=ExtResource("19_d37jh")]
-transform = Transform3D(-8.742278e-08, -2, 8.742278e-08, 0, -8.742278e-08, -2, 2, -8.742278e-08, 3.821371e-15, 68.425674, 378.35596, 102.29607)
+transform = Transform3D(-6.556708e-08, -1.5, 6.556708e-08, 0, -6.556708e-08, -1.5, 1.5, -6.556708e-08, 2.8660283e-15, 68.425674, 378.35596, 102.29607)
 
 [node name="tuyau_droite" parent="Proops/B1/TUYEAU" unique_id=192106279 instance=ExtResource("19_d37jh")]
-transform = Transform3D(-8.742278e-08, 2, -8.742278e-08, 0, -8.742278e-08, -2, -2, -8.742278e-08, 3.821371e-15, 53.439533, 378.3785, 102.37887)
+transform = Transform3D(-6.556708e-08, 1.5, -6.556708e-08, 0, -6.556708e-08, -1.5, -1.5, -6.556708e-08, 2.8660283e-15, 56.4528, 378.33832, 102.514084)
 
 [node name="tuyau" parent="Proops/B1/TUYEAU" unique_id=1793340695 instance=ExtResource("20_e371o")]
-transform = Transform3D(-2.4041265e-07, 0, 5.5, 0, 5.5, 0, -5.5, 0, -2.4041265e-07, 60.943474, 379.54144, 102.365326)
+transform = Transform3D(-1.9670125e-07, 0, 4.5, 0, 4.5, 0, -4.5, 0, -1.9670125e-07, 62.435715, 379.14276, 102.365326)
 
 [node name="CAMERA" type="Node3D" parent="Proops/B1" unique_id=1938845190]
 
@@ -7186,6 +7190,18 @@ transform = Transform3D(1.4974414, 3.8279153e-09, -0.08757251, 1.9852338e-23, 1.
 
 [node name="Sketchfab_Scene2" parent="Proops/B1/ESCALIER" unique_id=1641913754 instance=ExtResource("7_3u5es")]
 transform = Transform3D(-1.499998, 1.3113406e-07, -0.0024291205, 1.3113406e-07, 1.4999999, 1.0618025e-10, 0.0024291205, -1.0618025e-10, -1.499998, 63.57688, 373.98105, 77.8314)
+
+[node name="GRUE" type="Node3D" parent="Proops/B1" unique_id=438648569]
+
+[node name="Sketchfab_Scene" parent="Proops/B1/GRUE" unique_id=144183636 instance=ExtResource("21_l54ph")]
+transform = Transform3D(-6.119594e-08, 0, -1.4, 0, 1.4, 0, 1.4, 0, -6.119594e-08, 104.12202, 367.698, 167.90356)
+
+[node name="Area3D" type="Area3D" parent="Proops/B1/GRUE/Sketchfab_Scene" unique_id=2041855615]
+
+[node name="Collision_AREA_GRUE" type="CollisionShape3D" parent="Proops/B1/GRUE/Sketchfab_Scene/Area3D" unique_id=1173198459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3173294, 18.944885, 0.6207428)
+shape = SubResource("BoxShape3D_yvtnn")
+debug_color = Color(0.83335984, 0.34342477, 0.49283195, 0.41960785)
 
 [node name="B2" type="Node3D" parent="Proops" unique_id=760937447]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -15.302078)
@@ -7235,5 +7251,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.44824, 382.7482, 121.26435
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1251725679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4720078, -5.4321594, -4.348831)
 shape = SubResource("BoxShape3D_2fwfx")
+
+[connection signal="body_entered" from="Proops/B1/GRUE/Sketchfab_Scene/Area3D" to="Player" method="_on_area_3d_body_entered"]
 
 [editable path="Proops/B1/ESCALIER_DE_SECOUR/modular_fire_escape_2k"]
